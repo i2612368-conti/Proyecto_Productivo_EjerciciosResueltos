@@ -19,5 +19,5 @@ velocidad_final_kmh = velocidad_final_ms * 3.6
 
 # Mostrar los resultados en pantalla
 print("\nRESULTADO")
-print(f"La velocidad final en m/s es: {velocidad_final_ms:.2f} m/s")
-print(f"La velocidad final en km/h es: {velocidad_final_kmh:.2f} km/h")
+print(f"La velocidad final en m/s es: {velocidad_final_ms} m/s")
+print(f"La velocidad final en km/h es: {velocidad_final_kmh} km/h")
